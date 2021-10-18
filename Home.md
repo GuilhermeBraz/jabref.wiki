@@ -17,7 +17,7 @@
 
 class EntryTypeFactoryTest {
     private static final EntryType CUSTOM_TYPE = new UnknownEntryType("customType");
-    \//Class and entry for the class
+    //Class and entry for the class
     private EntryTypeFactory entryType;
     private BibEntryType entry;
 
@@ -47,8 +47,13 @@ class EntryTypeFactoryTest {
         assertEquals(false, RetornoFeito);
     }
 
-
-
-}
+    @Test
+    public void testeUmNullTrue() {
+        boolean RetornoFeito = entryType.isEqualNameAndFieldBased(entry, entry);
+        assertEquals(Objects.equals(entry.getType(), entry.getType())
+                && Objects.equals(entry.getRequiredFields(), entry.getRequiredFields())
+                && Objects.equals(entry.getOptionalFields(), entry.getOptionalFields())
+                && Objects.equals(entry.getSecondaryOptionalFields(), entry.getSecondaryOptionalFields()), RetornoFeito);
+    }
 
 ```
