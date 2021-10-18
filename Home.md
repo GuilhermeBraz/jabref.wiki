@@ -14,7 +14,15 @@
 ## codigo elaborado:
 
 ```
+package org.jabref.model.entry.types;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
+import java.util.Locale;
+import java.util.Objects;
+
+import org.jabref.model.entry.BibEntryType;
 class EntryTypeFactoryTest {
     private static final EntryType CUSTOM_TYPE = new UnknownEntryType("customType");
     //Class and entry for the class
